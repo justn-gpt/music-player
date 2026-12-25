@@ -2,11 +2,12 @@ name: Build and Push Docker Image
 
 on:
   push:
-    branches: [ main ]
     paths:
       - 'Dockerfile'
       - 'app.js'
       - 'package.json'
+      - 'public/**'
+  workflow_dispatch:
   pull_request:
     branches: [ main ]
   workflow_dispatch:
